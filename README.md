@@ -27,8 +27,11 @@ The manual test checklist is in `docs/test-plan.md`.
 
 ## Team
 
-To be added.
+- Ibragim Kamarov (60352)
+- Naida Maharramova (56710)
+- Mahammad Abdurahmanov (56894)
+
 
 ## Kanban board
 
-Link to be added.
+https://trello.com/b/OswJAzn0/agile-quiz
