@@ -1,0 +1,12 @@
+{
+  "name": "agile-quiz",
+  "version": "1.0.0",
+  "description": "A single page quiz app for practicing Scrum, Kanban and XP",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}
