@@ -30,6 +30,7 @@ The manual test checklist is in `docs/test-plan.md`.
 - Ibragim Kamarov (60352)
 - Naida Maharramova (56710)
 - Mahammad Abdurahmanov (56894)
+- Sadig Aliyev (66560)
 
 
 ## Kanban board
